@@ -1,0 +1,21 @@
+{
+  "status": "matched",
+  "author_pub_id": "VxAuxMwAAAAJ:NDuN12AVoxsC",
+  "scholar_title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
+  "fetched_at": "2026-12-26T09:01:49.448841+00:00",
+  "openalex_id": "https://openalex.org/W7254015549",
+  "doi": "https://doi.org/10.48550/arxiv.2612.36094",
+  "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
+  "publication_date": "2026-12-22",
+  "publication_year": 2026,
+  "authors": [
+    "Chenyuan Zhang",
+    "Haochong Luo",
+    "Guang Hu",
+    "Hamid Rezatofighi",
+    "Buser Say",
+    "Mor Vered"
+  ],
+  "venue": "arXiv",
+  "type": "preprint"
+}

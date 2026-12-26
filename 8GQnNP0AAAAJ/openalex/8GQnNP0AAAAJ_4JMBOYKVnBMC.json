@@ -1,0 +1,28 @@
+{
+  "status": "matched",
+  "author_pub_id": "8GQnNP0AAAAJ:4JMBOYKVnBMC",
+  "scholar_title": "From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies",
+  "fetched_at": "2026-12-19T09:41:23.622623+00:00",
+  "openalex_id": "https://openalex.org/W7247341236",
+  "doi": "https://doi.org/10.48550/arxiv.2612.07000",
+  "title": "From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies",
+  "publication_date": "2026-12-04",
+  "publication_year": 2026,
+  "authors": [
+    "Linghan Chen",
+    "Yudong Gao",
+    "Siyuan Ma",
+    "Wenhan Wu",
+    "Yutian Zhang",
+    "Shangxuan Zhang",
+    "Qi Li",
+    "Quan Shi",
+    "Zhuoyun Li",
+    "Xiaolong Liu",
+    "Xutao Mao",
+    "Honglong Chen",
+    "Jingwen Ye"
+  ],
+  "venue": "arXiv",
+  "type": "preprint"
+}
