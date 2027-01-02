@@ -1,0 +1,22 @@
+{
+  "status": "matched",
+  "author_pub_id": "VxAuxMwAAAAJ:PyEswDtIyv0C",
+  "scholar_title": "WhereNext: A Benchmark for Question-Guided 6-DoF Viewpoint Prediction",
+  "fetched_at": "2026-12-24T23:53:08.743823+00:00",
+  "openalex_id": "https://openalex.org/W7253979828",
+  "doi": "https://doi.org/10.48550/arxiv.2612.32770",
+  "title": "WhereNext: A Benchmark for Question-Guided 6-DoF Viewpoint Prediction",
+  "publication_date": "2026-12-17",
+  "publication_year": 2026,
+  "authors": [
+    "Fucai Ke",
+    "Samuel Ethan Gan",
+    "Boying Li",
+    "Yit Hong Choo",
+    "Zifeng Yuan",
+    "Shuo Huang",
+    "Hamid Rezatofighi"
+  ],
+  "venue": "arXiv",
+  "type": "preprint"
+}
